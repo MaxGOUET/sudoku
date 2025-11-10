@@ -17,6 +17,7 @@ function afficherJeu() {
       tr.appendChild(td);
     }
   }
+  controlNb();
 }
 // on récupére le bouton d'affichage du jeu et on vide le tbody pour n'afficher qu'une grille a la fois
 function btn() {
@@ -25,4 +26,12 @@ function btn() {
     tbody.innerHTML = "";
     afficherJeu();
   });
+}
+
+function controlNb() {
+  let trZero = document
+    .querySelectorAll("#tr0 input")
+    .forEach(function (input) {
+      console.log(input.value);
+    });
 }
